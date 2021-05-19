@@ -1011,7 +1011,9 @@ This is the second page of the index due to a limitation in GitHub wikis to 500 
 * Row size
   * DB2 Table Row (Tuple) Size. Virtual-DBA. Ember Crooks. 2016. Blog - http://www.virtual-dba.com/db2-row-size/
 * Row_Number
+  * Db2 ROW_NUMBER. db2 tutorial. Tutorial - https://www.db2tutorial.com/db2-window-functions/db2-row_number/
   * How to number your sql results. DBMSguy.com. Paul Mayhew. 2009. Blog - http://dbmsguy.com/blog/2009/05/how-to-number-your-sql-results/
+  * How to Use ROW_NUMBER() in DB2. Chartio. AJ Welch. Blog - https://chartio.com/resources/tutorials/how-to-use-row-number-in-db2/
 * RPO - Recovery Point Objective
   * High Availability Options for Db2 LUW. db2commerce. Ember Crooks. 2018. Blog - http://datageek.blog/2018/01/18/high-availability-options-for-db2-luw/
 * RR
