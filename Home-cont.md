@@ -374,6 +374,7 @@ This is the second page of the index due to a limitation in GitHub wikis to 500 
   * Security. DeveloperWorks. Graham G. Milne. 2006. Article - https://www.ibm.com/developerworks/data/tutorials/db2-cert7302/db2-cert7302.html
   * SQL805N on NULLID.SYS* package. Raju Pillai. 2009. Blog - http://techsatwork.com/blog/?p=31
   * DB2 Handling -805 on SYSLH2 packages. KBCE. Cristian Molaro. 2010. Blog - https://www.kbce.com/db2-handling-805-on-syslh2-packages/
+  * Investigating query performance using EXPLAIN_FROM_SECTION procedure. Don't cry because it is over, smile because it happened! Eric Xu. 2011. Blog - https://xcoolwinds.wordpress.com/2011/06/07/investigating-query-performance-using-explain-from-section-procedure/
 * Package cache
   * Solve IBM BPM performance issues with IBM DB2 examples. DeveloperWorks. Stephan Volz and Bonnie Brummond. 2015. Article - https://www.ibm.com/developerworks/bpm/bpmjournal/1509_volz2-trs/1509_volz2.html
   * DB2 Memory Area In-Depth: The Package Cache. db2commerce. Ember Brooks. 2016. Blog - http://datageek.blog/2016/09/20/db2-memory-area-in-depth-the-package-cache/
@@ -1136,6 +1137,7 @@ Sabine Reich. 2018. Blog - https://blogs.sap.com/2018/08/07/how-to-use-indexes-f
   * IBM Db2 Tech Talk: Db2 Security and Compliance Support. Db2 Tech Talk. Roger Sanders. 2018. Webminar - https://www.ibm.com/events/Z56SMPES
 * Section
   * db2top Agent Screen (Part 1). The K Guy. Keith McDonald. 2010. Blog - http://www.thekguy.com/db2top-agent-screen-part-1.html
+  * Investigating query performance using EXPLAIN_FROM_SECTION procedure. Don't cry because it is over, smile because it happened! Eric Xu. 2011. Blog - https://xcoolwinds.wordpress.com/2011/06/07/investigating-query-performance-using-explain-from-section-procedure/
 * Section_Actual
   * RUNSTATS and REORG-2: How to automate runstats. db2 performance. Sameer Kumar. 2011. Blog - http://db2performance.blogspot.com/2011/04/runstats-and-reorg-2-how-to-automate.html
 * Security
@@ -1831,7 +1833,10 @@ Sabine Reich. 2018. Blog - https://blogs.sap.com/2018/08/07/how-to-use-indexes-f
     * (Identify the version and level of fixpack of Db2) Conocer la versión y el nivel de parcheo de DB2. DB2 Util (Spanish). Oscar Paredes. 2010. Blog - https://web.archive.org/web/20180805191138/http://www.db2util.es/administracion/conocer-la-version-y-el-nivel-de-parcheo-de-db2/
   * SysProc.EvMon_Upgrade_Tables
     * DB2 Upgrade Detail: Upgrading Event Monitor Tables. db2commerce. Ember Crooks. 2016. Blog - http://datageek.blog/2016/12/20/db2-upgrade-detail-upgrading-event-monitor-tables/
+  * SysProc.Explain_From_Section
+    * Investigating query performance using EXPLAIN_FROM_SECTION procedure. Don't cry because it is over, smile because it happened! Eric Xu. 2011. Blog - https://xcoolwinds.wordpress.com/2011/06/07/investigating-query-performance-using-explain-from-section-procedure/
   * SysProc.Explain_From_Activity
+    * Investigating query performance using EXPLAIN_FROM_SECTION procedure. Don't cry because it is over, smile because it happened! Eric Xu. 2011. Blog - https://xcoolwinds.wordpress.com/2011/06/07/investigating-query-performance-using-explain-from-section-procedure/
     * Capturing SQL statements and performance metrics for a single application database-connection in DB2. ThinkingDB2! David Sciaraffa. 2015. Blog - http://thinkingdb2.blogspot.com.co/2015/04/capturing-sql-statements-and-activities.html
   * SysProc.Get_DbSize_Info
     * Database Size and Table Sizes. Zinox. Vikram Khatri. 2017. Blog - http://www.zinox.com/archives/30319
@@ -1865,6 +1870,7 @@ Sabine Reich. 2018. Blog - https://blogs.sap.com/2018/08/07/how-to-use-indexes-f
     * Avoiding Lock Escalations and Improving Application Concurrency. ThinkingDB2! David Sciaraffa. 2017. Blog - http://thinkingdb2.blogspot.com.co/2017/09/avoiding-lock-escalations-and-improving.html
   * SysProc.Mon_Get_Pkg_Cache_Stmt
     * Where a DB Request Spends Time in DB2 9.7? DB2 Diary from Radhesh. Radhesh Kumar. 2010. Blog - http://radheshk.blogspot.com/2010/03/where-db-request-spends-time-in-db2-97.html
+    * Investigating query performance using EXPLAIN_FROM_SECTION procedure. Don't cry because it is over, smile because it happened! Eric Xu. 2011. Blog - https://xcoolwinds.wordpress.com/2011/06/07/investigating-query-performance-using-explain-from-section-procedure/
     * Usage Lists – Big Brother is watching, but only where he is looking. Dangerous DBA. Philip Carrington. 2013. Blog - http://www.dangerousdba.com/usage-lists-big-brother-is-watching-but-only-where-he-is-looking/
     * DB2 Tips n Tricks Part 38 - Limitation on Monitor Metrics by Dynamic SQL Snapshot. DB2-LUW-ACADEMY. Harishkumar Pathanga. 2014. Video - https://www.youtube.com/watch?v=MO-UlXkiRoo
     * DB2 Performance Queries: Stolen from Scott hayes and changed to use mon_get_functions. DB2 Knowledge Base Raf. Raf Mathijs. 2015. Blog - http://db2-luw-knowledgebase.blogspot.com.co/2015/03/db2-performance-queries-stolen-from.html
